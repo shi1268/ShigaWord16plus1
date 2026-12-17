@@ -3,10 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>滋賀知識検定｜滋賀ワード16＋1</title>
 <meta name="description" content="滋賀ワード16問の検定クイズ。滋賀知識は何級？エクストラ問題で+2417点も。非公式ファンサイト。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="滋賀知識検定｜滋賀ワード16＋1">
+<meta property="og:description" content="滋賀ワード16問の検定クイズ。滋賀知識は何級？エクストラ問題で+2417点も。非公式ファンサイト。">
+<meta property="og:url" content="https://shi1268.github.io/ShigaWord16plus1/">
+<meta property="og:image" content="https://shi1268.github.io/ShigaWord16plus1/images/shigaken.png">
+<meta name="twitter:card" content="summary_large_image">
 <script>
 /* oriがアップロードする images/<ファイル名> を最優先で表示する。
    まだ無い間は assets/ の仮画像、それも無ければ絵文字プレースホルダーに落とす。
@@ -30,23 +36,22 @@ function hydrateImgs(root){
 </script>
 <style>
 :root{
---bg:#fbfdf9; --bg2:#eef7f2; --surface:#ffffff; --surface2:#f2f9fb;
---ink:#173a47; --muted:#55707b; --line:#c9e7ef;
---lake:#009fe3; --lake-deep:#0077b6; --lake-soft:#dff3fb;
---coral:#e86a17; --sun:#ffb703; --leaf:#5da244; --pink:#7fc8e8; --gold:#d99a2b;
+--bg:#fdfffb; --bg2:#eef7ec; --surface:#ffffff; --surface2:#f4faf3;
+--ink:#14313d; --muted:#3f5c66; --line:#c4e3d8;
+--lake:#009fe3; --lake-deep:#006ca8; --lake-soft:#dff3fb;
+--coral:#e86a17; --coral-deep:#b84e08; --sun:#ffb703;
+--leaf:#4e8f2e; --leaf-deep:#3c7322; --leaf-bright:#8bc34a; --leaf-soft:#e6f4dc;
+--pink:#7fc8e8; --gold:#b97f14;
 --font-body:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
 --font-round:"Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
 --shadow:0 1px 2px rgba(0,90,130,.06),0 10px 28px rgba(0,110,160,.10);
 --r-lg:28px; --r-md:20px; --r-sm:14px;
 }
-@media (prefers-color-scheme:dark){
-:root{--bg:#062633;--bg2:#08303f;--surface:#0d3a4a;--surface2:#114556;--ink:#eaf7fb;--muted:#a9cbd6;--line:#1d5a70;--lake:#33b5e8;--lake-deep:#8fd8f2;--lake-soft:#114b61;--coral:#ff9a3d;--leaf:#8fce6e;--shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px rgba(0,0,0,.35)}
-}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;font-family:var(--font-body);color:var(--ink);
-background:radial-gradient(900px 500px at 85% -5%,var(--lake-soft),transparent 60%),radial-gradient(700px 420px at -10% 30%,#e6f4e2,transparent 60%),linear-gradient(180deg,var(--bg),var(--bg2));
+background:radial-gradient(900px 500px at 85% -5%,var(--lake-soft),transparent 60%),radial-gradient(760px 460px at -10% 28%,#dff0d2,transparent 62%),radial-gradient(620px 380px at 105% 62%,#ffe9d6,transparent 60%),linear-gradient(180deg,var(--bg),var(--bg2));
 padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
 button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;min-height:44px;
 transition:scale 150ms ease-out,background-color 150ms ease-out,color 150ms ease-out,opacity 150ms ease-out,filter 150ms ease-out}
@@ -57,14 +62,16 @@ h1,h2,h3,.maru{font-family:var(--font-round)}
 [hidden]{display:none!important}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;
 padding:12px 26px;font-weight:900;background:var(--lake-deep);color:#fff;box-shadow:var(--shadow);text-decoration:none}
-.btn.coral{background:#c2540a}
+.btn.coral{background:var(--coral-deep)}
+.btn.leaf{background:var(--leaf-deep);color:#fff}
 .btn.ghost{background:transparent;color:var(--muted);border:1.5px solid var(--line);box-shadow:none}
 .btn.big{font-size:1.15rem;padding:16px 38px;min-height:60px}
 @media(hover:hover){.btn:hover{filter:brightness(1.07)}}
 .note{font-size:.82rem;color:var(--muted);line-height:1.7}
 section{margin-top:34px}
 .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.sec-head h2{margin:0;font-size:clamp(1.4rem,4.5vw,1.9rem);font-weight:900}
+.sec-head h2{margin:0;font-size:clamp(1.4rem,4.5vw,1.9rem);font-weight:900;position:relative;padding-bottom:6px}
+.sec-head h2::after{content:"";position:absolute;left:0;bottom:0;width:72px;height:5px;border-radius:999px;background:linear-gradient(90deg,var(--leaf-bright) 50%,var(--coral) 50%)}
 .sec-head p{margin:0;color:var(--muted);font-size:.92rem}
 .ph{position:relative;overflow:hidden;border-radius:var(--r-md);
 background:linear-gradient(150deg,var(--ph1,#009fe3),var(--ph2,#7fc8e8));
@@ -77,22 +84,23 @@ display:grid;place-items:center;color:#fff;text-align:center}
 object-fit:contain;object-position:center;padding:8px;opacity:0;transition:opacity 300ms ease-out}
 .ph img.loaded{opacity:1}
 .ph.has-img .ph-emoji,.ph.has-img .ph-name{visibility:hidden}
-.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#ffffff,#e8f6fc 58%,#eef8ec);
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#ffffff,#e9f6fd 52%,#eef8e4);
 color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r-lg);padding:30px 24px 28px;box-shadow:var(--shadow)}
-.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:rgba(0,159,227,.10)}
-@media(prefers-color-scheme:dark){.hero{background:linear-gradient(135deg,#0d3a4a,#0a465e 58%,#0d4038)}}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:rgba(139,195,74,.16);box-shadow:-190px 150px 0 -60px rgba(232,106,23,.12)}
 .hero-grid{position:relative;z-index:1;display:grid;gap:22px}
 @media(min-width:820px){.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center}}
 .badge{display:inline-block;background:#fff;color:var(--lake-deep);font-weight:900;font-size:.78rem;padding:5px 12px;border-radius:999px}
-.hero h1{color:var(--lake);margin:6px 0 4px;font-size:clamp(2.2rem,7.5vw,3.6rem);font-weight:900;letter-spacing:.02em;line-height:1.15}
+.hero h1{color:var(--lake-deep);margin:6px 0 4px;font-size:clamp(2.2rem,7.5vw,3.6rem);font-weight:900;letter-spacing:.02em;line-height:1.15}
 .hero .sub{margin:0 0 10px;font-family:var(--font-round);font-weight:700;font-size:1.05rem;color:var(--lake-deep)}
 .hero p.lead{margin:0;max-width:34em;line-height:1.8;color:var(--muted)}
 .hero-stats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 .hero-stats span{background:var(--surface);border:1.5px solid var(--line);
 border-radius:999px;padding:6px 14px;font-size:.86rem;font-weight:700}
-.hero-stats b{color:var(--coral)}
+.hero-stats b{color:var(--coral-deep)}
+.hero-stats span:nth-child(even) b{color:var(--leaf-deep)}
+.hero-stats span:nth-child(even){border-color:#bcdca8;background:#f6fbf1}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.hero-actions .btn.ghost{color:var(--lake-deep);border-color:var(--line);background:var(--surface)}
+.hero-actions .btn.ghost{color:var(--leaf-deep);border:2px solid var(--leaf-bright);background:#fff}
 .hero-visual{aspect-ratio:1/1;width:min(100%,380px);max-height:380px;margin-inline:auto;
 box-shadow:0 14px 34px rgba(0,110,160,.20);border:3px solid #fff}
 .hero-visual .ph-emoji{font-size:4.4rem}
@@ -102,25 +110,24 @@ box-shadow:0 14px 34px rgba(0,110,160,.20);border:3px solid #fff}
 .flow ol{margin:0;padding:0;list-style:none;display:grid;gap:12px}
 @media(min-width:720px){.flow ol{grid-template-columns:repeat(3,1fr)}}
 .flow li{display:flex;gap:12px;align-items:flex-start;line-height:1.7;font-size:.94rem}
-.flow .num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--lake);color:#fff;
+.flow .num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--lake-deep);color:#fff;
 display:grid;place-items:center;font-family:var(--font-round);font-weight:900}
+.flow li:nth-child(2) .num{background:var(--leaf-deep)}
+.flow li:nth-child(3) .num{background:var(--coral-deep)}
 .flow li b{display:block;font-family:var(--font-round)}
 .map-card{margin-top:16px;background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:14px}
-.map-stage{position:relative;border-radius:var(--r-md);overflow:hidden;background:linear-gradient(180deg,#eaf7ee,#d8f0e4);max-width:520px;margin:0 auto}
-@media(prefers-color-scheme:dark){.map-stage{background:linear-gradient(180deg,#0d3a33,#0a2e39)}}
+.map-stage{position:relative;border-radius:var(--r-md);overflow:hidden;background:linear-gradient(180deg,#f0f8e8,#dcf0d2);max-width:520px;margin:0 auto}
 .map-stage svg{display:block;width:100%;height:auto}
 .lake-shape{fill:#38b6e8}
-@media(prefers-color-scheme:dark){.lake-shape{fill:#17879c}}
 .lake-label{font-family:var(--font-round);font-weight:900;fill:#fff;font-size:22px;letter-spacing:.35em}
-.area-label{font-size:12px;font-weight:700;fill:#5d7d6a}
-@media(prefers-color-scheme:dark){.area-label{fill:#8fb8a4}}
+.area-label{font-size:12px;font-weight:700;fill:#47684f}
 .pin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:1px;pointer-events:none}
 .pin .dot{width:32px;height:32px;border-radius:50% 50% 50% 4px;rotate:-45deg;background:var(--coral);
 border:2.5px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.25);display:grid;place-items:center}
 .pin .dot i{rotate:45deg;font-style:normal;font-family:var(--font-round);font-weight:900;color:#fff;font-size:.9rem}
 .pin .pin-name{background:var(--surface);color:var(--ink);font-size:.66rem;font-weight:700;padding:2px 8px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.18);white-space:nowrap}
-.pin.correct .dot{background:var(--leaf)}
-.pin.correct .pin-name{background:var(--leaf);color:#fff}
+.pin.correct .dot{background:var(--leaf-deep)}
+.pin.correct .pin-name{background:var(--leaf-deep);color:#fff}
 .pin.wrong .dot{background:#8a9a9e}
 .map-caption{font-size:.8rem;color:var(--muted);margin:10px 4px 2px;line-height:1.6;text-align:center}
 .exam-card{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:18px 20px;max-width:760px;margin:0 auto}
@@ -128,33 +135,51 @@ border:2.5px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.25);display:grid;place
 .exam-top .qno{font-family:var(--font-round);font-weight:900;font-size:1.35rem}
 .exam-top .qno b{color:var(--lake);font-size:1.7rem}
 .exam-top .score-now{font-weight:700;color:var(--muted);font-size:.92rem}
-.exam-top .score-now b{color:var(--coral);font-size:1.1rem}
+.exam-top .score-now b{color:var(--coral-deep);font-size:1.1rem}
 .bar{height:12px;border-radius:999px;background:var(--lake-soft);overflow:hidden;margin:10px 0 14px}
-.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--lake),#7fc8e8,var(--leaf));transition:width 450ms cubic-bezier(.2,0,0,1)}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--lake),var(--leaf-bright) 55%,var(--coral));transition:width 450ms cubic-bezier(.2,0,0,1)}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
 .q-visual{height:200px;max-height:200px;width:min(100%,520px);margin:0 auto 12px}
+.ph .ph-mystery{font-family:var(--font-round);font-weight:900;font-size:5.2rem;line-height:1;color:#fff;
+text-shadow:0 6px 18px rgba(0,60,40,.35)}
+.ph .ph-word{font-family:var(--font-round);font-weight:900;font-size:clamp(2rem,8vw,3.1rem);line-height:1.25;color:#fff;
+text-shadow:0 4px 14px rgba(0,60,40,.35);padding:0 18px;word-break:keep-all}
+.ph .ph-sub{margin-top:8px;font-size:.82rem;font-weight:700;color:#fff;background:rgba(0,0,0,.22);
+display:inline-block;padding:3px 14px;border-radius:999px}
+.ph .float-q{position:absolute;font-family:var(--font-round);font-weight:900;color:rgba(255,255,255,.75);
+line-height:1;pointer-events:none;text-shadow:0 3px 8px rgba(0,60,40,.25)}
+.ph .float-q.f1{left:9%;top:14%;font-size:1.9rem;rotate:-14deg}
+.ph .float-q.f2{right:11%;top:20%;font-size:1.4rem;rotate:12deg}
+.ph .float-q.f3{left:16%;bottom:13%;font-size:1.25rem;rotate:8deg}
+.ph .float-q.f4{right:8%;bottom:18%;font-size:2.2rem;rotate:-9deg}
+@media(prefers-reduced-motion:no-preference){
+.ph .float-q{animation:floatQ 3.2s ease-in-out infinite}
+.ph .float-q.f2{animation-delay:-.8s}.ph .float-q.f3{animation-delay:-1.6s}.ph .float-q.f4{animation-delay:-2.4s}
+.ph .ph-mystery{animation:floatQ 3.2s ease-in-out infinite}
+@keyframes floatQ{0%,100%{translate:0 0}50%{translate:0 -7px}}
+}
 .q-visual .ph-emoji{font-size:3.2rem}
 .q-cat{display:inline-block;background:var(--lake-soft);color:var(--lake-deep);font-weight:900;
 font-size:.78rem;padding:4px 12px;border-radius:999px}
-@media(prefers-color-scheme:dark){.q-cat{color:#bfeef5}}
+.q-cat.food{background:#ffe9d6;color:var(--coral-deep)}
+.q-cat.word{background:var(--leaf-soft);color:var(--leaf-deep)}
 .quiz-q{font-weight:900;line-height:1.6;margin:10px 0 12px;font-size:1.15rem;font-family:var(--font-round)}
 .choices{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media(max-width:640px){.choices.one-col{grid-template-columns:1fr}}
 .choice{display:flex;align-items:center;gap:12px;text-align:left;border:2px solid var(--line);
 background:var(--surface2);color:var(--ink);border-radius:16px;padding:12px 14px;font-weight:700;line-height:1.45;min-height:54px}
 .choice .mark{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--line);
 display:grid;place-items:center;font-family:var(--font-round);font-weight:900;font-size:.9rem;background:var(--surface)}
-@media(hover:hover){.choice:hover:not(:disabled){border-color:var(--lake)}}
+@media(hover:hover){.choice:hover:not(:disabled){border-color:var(--leaf);background:var(--leaf-soft)}}
 .choice:disabled{opacity:1;cursor:default}
-.choice.correct{background:var(--leaf);border-color:var(--leaf);color:#fff}
-.choice.correct .mark{background:#fff;color:var(--leaf);border-color:#fff}
+.choice.correct{background:var(--leaf-deep);border-color:var(--leaf-deep);color:#fff}
+.choice.correct .mark{background:#fff;color:var(--leaf-deep);border-color:#fff}
 .choice.wrong{background:#fde8e2;border-color:var(--coral);color:#8c2b12}
 .choice.wrong .mark{background:var(--coral);color:#fff;border-color:var(--coral)}
-@media(prefers-color-scheme:dark){.choice.wrong{background:#4a2418;color:#ffb59d}}
 .feedback{margin-top:14px;border-radius:16px;padding:13px 16px;line-height:1.7;font-size:.93rem;display:none}
 .feedback.show{display:block}
-.feedback.good{background:#e8f6e4;color:#2e5b1e}
-.feedback.bad{background:#fff1e4;color:#7c3a12}
-@media(prefers-color-scheme:dark){.feedback.good{background:#123c2a;color:#b7ecd0}.feedback.bad{background:#40240f;color:#ffd3ae}}
+.feedback.good{background:#e6f4dc;color:#2e5b1e}
+.feedback.bad{background:#fff0e0;color:#7c3a12}
 .feedback .verdict{font-family:var(--font-round);font-weight:900;font-size:1.2rem;display:block;margin-bottom:4px}
 .feedback a{color:inherit;font-weight:700}
 .exam-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;justify-content:flex-end}
@@ -167,8 +192,8 @@ padding:10px;max-width:760px;margin:0 auto}
 .cert .cert-kicker{font-family:var(--font-round);font-weight:900;letter-spacing:.3em;color:var(--gold);font-size:.9rem;position:relative}
 .cert h2{margin:8px 0 2px;font-size:clamp(1.5rem,5vw,2rem);font-weight:900;position:relative}
 .cert .grade{font-family:var(--font-round);font-weight:900;font-size:clamp(1.45rem,6vw,2.4rem);line-height:1.4;margin:14px 0 2px;position:relative}
-.cert .grade b{color:var(--coral);font-size:1.35em;white-space:nowrap}
-.cert .grade .grade-title{display:block;font-size:.62em;color:var(--lake-deep);margin-top:2px}
+.cert .grade b{color:var(--coral-deep);font-size:1.35em;white-space:nowrap}
+.cert .grade .grade-title{display:block;font-size:.62em;color:var(--leaf-deep);margin-top:2px}
 .cert .score-big{font-family:var(--font-round);font-weight:900;font-size:clamp(2.6rem,10vw,4rem);line-height:1.1;position:relative}
 .cert .score-big small{font-size:.38em;color:var(--muted);font-weight:700}
 .cert .correct-n{font-weight:700;color:var(--muted);position:relative}
@@ -183,7 +208,7 @@ font-family:var(--font-round);font-weight:900;font-size:.95rem;line-height:1.25;
 .cat-row .n{text-align:right;color:var(--muted)}
 .result-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px;position:relative}
 .btn.x-btn{background:#000;color:#fff}
-@media(prefers-color-scheme:dark){.btn.x-btn{background:#fff;color:#000}}
+.btn.x-btn-quiet{background:transparent;color:var(--muted);border:2px solid var(--line);font-size:.88rem;padding:8px 18px;min-height:44px}
 .extra-cta{margin-top:22px;position:relative}
 .btn.extra-btn{width:100%;max-width:520px;font-size:clamp(1.05rem,5.2vw,1.3rem);white-space:nowrap;padding:20px 18px;min-height:72px;color:#5c3d00;
 background:linear-gradient(110deg,#ffb703,#ff8a3d,#ffb703);background-size:200% 100%;
@@ -216,8 +241,8 @@ padding:18px 36px;min-height:66px;box-shadow:0 10px 28px rgba(230,33,23,.35);mar
 @media(hover:hover){.song-btn:hover{filter:brightness(1.08)}}
 .induce{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}
 .induce a{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:999px;
-font-weight:900;text-decoration:none;color:#fff;background:#c2540a;box-shadow:var(--shadow)}
-.induce a.alt{background:var(--lake)}
+font-weight:900;text-decoration:none;color:#fff;background:var(--coral-deep);box-shadow:var(--shadow)}
+.induce a.alt{background:var(--leaf-deep)}
 @media(hover:hover){.induce a:hover{filter:brightness(1.07)}}
 .zukan-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:16px}
 @media(max-width:480px){.zukan-grid{grid-template-columns:repeat(2,1fr)}}
@@ -228,10 +253,11 @@ padding:14px;display:flex;flex-direction:column;gap:7px}
 .card .ph .ph-emoji{font-size:2.4rem}
 .card .ph .ph-name{font-size:.92rem}
 .card h3{margin:2px 0 0;font-size:1.05rem;font-weight:900;line-height:1.35}
-.card .cat{font-size:.75rem;font-weight:900;color:var(--lake)}
-.card .desc{font-size:.82rem;line-height:1.65;color:var(--muted);margin:0}
+.card .cat{font-size:.75rem;font-weight:900;color:var(--lake-deep)}
+.card .cat.food{color:var(--coral-deep)}
+.card .cat.word{color:var(--leaf-deep)}
+.card .desc{font-size:.92rem;line-height:1.75;color:#2c4a54;margin:0}
 .card .ref{font-size:.8rem;font-weight:700;color:var(--lake-deep);margin-top:auto}
-@media(prefers-color-scheme:dark){.card .ref{color:var(--lake)}}
 .card.locked{background:var(--surface2)}
 .card.locked h3{color:var(--muted)}
 .card.locked .ph img{filter:blur(7px) brightness(.75)}
@@ -239,7 +265,7 @@ padding:14px;display:flex;flex-direction:column;gap:7px}
 font-family:var(--font-round);font-weight:900;font-size:2.6rem;color:#fff;text-shadow:0 3px 10px rgba(0,0,0,.45)}
 .card .stamp{position:absolute;top:10px;right:10px;z-index:2;color:#fff;font-size:.68rem;font-weight:900;
 padding:3px 10px;border-radius:999px;rotate:6deg;box-shadow:0 3px 8px rgba(0,0,0,.2)}
-.card .stamp.ok{background:var(--leaf)}
+.card .stamp.ok{background:var(--leaf-deep)}
 .card .stamp.ng{background:#8a9a9e}
 footer{margin-top:40px;color:var(--muted);font-size:.82rem;line-height:1.8;text-align:center}
 .toast{position:fixed;left:50%;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
@@ -248,6 +274,11 @@ font-weight:700;opacity:0;pointer-events:none;transition:opacity 250ms ease-out,
 max-width:calc(100vw - 32px);text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media(prefers-reduced-motion:reduce){.toast{transition:opacity 150ms ease-out}}
+.sound-toggle{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:60;
+display:inline-flex;align-items:center;gap:6px;background:var(--surface);color:var(--leaf-deep);
+border:2px solid var(--leaf-bright);border-radius:999px;padding:8px 16px;min-height:44px;
+font-weight:900;font-size:.88rem;box-shadow:var(--shadow)}
+.sound-toggle[aria-pressed="false"]{color:var(--muted);border-color:var(--line)}
 body.exam-mode .wrap{padding-top:12px}
 @media(max-width:640px){
 .wrap{padding:14px 12px 44px}
@@ -260,6 +291,8 @@ body.exam-mode .wrap{padding-top:12px}
 .bar{height:10px;margin:8px 0 10px}
 .q-visual{height:118px;max-height:118px;margin-bottom:10px;border-radius:16px}
 .q-visual .ph-emoji{font-size:2.4rem}
+.q-visual .ph-mystery{font-size:3.6rem}
+.q-visual .ph-word{font-size:clamp(1.6rem,9vw,2.2rem)}
 .q-cat{font-size:.72rem;padding:3px 10px}
 .quiz-q{font-size:1.04rem;line-height:1.55;margin:8px 0 10px}
 .choices{gap:8px}
@@ -271,9 +304,34 @@ body.exam-mode .wrap{padding-top:12px}
 .exam-actions .btn.big{font-size:1.02rem;padding:11px 30px;min-height:50px}
 .exam-quit{margin-top:8px}
 }
+
+/* エクストラ問題: フリップ＋スタンプ演出 */
+.extra-card{perspective:1200px}
+.flip-inner{position:relative;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.7,.3,1.15)}
+.flip-inner.flipped{transform:rotateY(180deg)}
+.flip-front,.flip-back{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip-back{transform:rotateY(180deg)}
+.flip-front{position:absolute;inset:-34px -24px;display:grid;place-items:center;z-index:2;
+background:linear-gradient(135deg,#ffb703,#ff8a3d);color:#5c3d00;border-radius:var(--r-lg);
+font-family:var(--font-round);font-weight:900;font-size:clamp(1.4rem,6vw,2rem);text-align:center;padding:24px}
+.final-card{position:relative;overflow:hidden}
+.extra-stamp{position:absolute;top:26px;right:22px;width:118px;height:118px;border-radius:50%;
+border:4px double #d7263d;color:#d7263d;display:grid;place-items:center;text-align:center;
+font-family:var(--font-round);font-weight:900;line-height:1.3;transform:rotate(-12deg);
+background:rgba(255,255,255,.55);pointer-events:none;z-index:3}
+.extra-stamp small{font-size:.72rem;letter-spacing:.15em}
+.extra-stamp .pts{font-size:1.25rem}
+.extra-stamp.slam{animation:stampSlam .45s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes stampSlam{0%{opacity:0;transform:rotate(-24deg) scale(2.4)}60%{opacity:1;transform:rotate(-12deg) scale(.92)}100%{opacity:1;transform:rotate(-12deg) scale(1)}}
+.final-card.shake{animation:cardShake .3s ease .18s}
+@keyframes cardShake{0%,100%{transform:translateY(0)}40%{transform:translateY(3px)}70%{transform:translateY(-1px)}}
+@media(max-width:480px){.extra-stamp{width:92px;height:92px;top:14px;right:12px}.extra-stamp .pts{font-size:1.05rem}}
+@media(prefers-reduced-motion:reduce){.flip-inner{transition:none}.extra-stamp.slam,.final-card.shake{animation:none}}
+
 </style>
 </head>
 <body>
+<button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true" aria-label="効果音のオン・オフ切り替え">🔊 音 ON</button>
 <div class="wrap">
 
 <div id="topView">
@@ -293,7 +351,7 @@ body.exam-mode .wrap{padding-top:12px}
 </div>
 <div class="ph hero-visual" style="--ph1:#009fe3;--ph2:#7fc8e8">
 <div><div class="ph-emoji" aria-hidden="true">🏯</div><div class="ph-name">滋賀県</div></div>
-<img data-img="shigaken.png" alt="滋賀県の写真" onload="imgLoaded(this)">
+<img data-img="shigaken.webp" alt="滋賀県の写真" decoding="async" fetchpriority="high" onload="imgLoaded(this)">
 </div>
 </div>
 </header>
@@ -357,8 +415,8 @@ body.exam-mode .wrap{padding-top:12px}
 <p class="note">最後の1問。正解のご褒美は +2417点！全問正解なら合計4017点＝滋賀県の面積に。</p>
 </div>
 <div class="result-actions">
-<a class="btn x-btn" id="xShareBtn" href="#" target="_blank" rel="noopener">Xで結果を共有する</a>
-<button class="btn" id="resultZukanBtn" type="button">カード図鑑で復習する</button>
+<a class="btn x-btn-quiet" id="xShareBtn" href="#" target="_blank" rel="noopener">Xで結果を共有する</a>
+<button class="btn leaf" id="resultZukanBtn" type="button">カード図鑑で復習する</button>
 <button class="btn ghost" id="retryBtn" type="button">もう一度受験する</button>
 </div>
 </div>
@@ -381,19 +439,19 @@ body.exam-mode .wrap{padding-top:12px}
 <div class="final-card">
 <span class="bonus-badge" id="bonusBadge" hidden>+2417点 ボーナス！</span>
 <h2 id="finalTitle"></h2>
-<p id="finalText"></p>
-<div class="final-score"><span id="finalScore">0</span><small> 点（最終得点）</small></div>
-<p class="note" id="finalNote"></p>
 <div>
 <a class="song-btn" href="https://youtu.be/Oqeuq0ybW34?si=uZ5N09TZq-E8XYxv" target="_blank" rel="noopener">▶ 曲を聴く（YouTube）</a>
 </div>
+<p id="finalText" style="margin-top:20px"></p>
+<div class="final-score"><span id="finalScore">0</span><small> 点（最終得点）</small></div>
+<p class="note" id="finalNote"></p>
 <div class="induce">
 <a href="https://www.youtube.com/@nanaco775" target="_blank" rel="noopener">琵琶ちゃぷのチャンネルへ</a>
 <a class="alt" href="https://shi1268.github.io/Biwachap15gacha/" target="_blank" rel="noopener">おすすめ動画ガチャを引く</a>
 </div>
 <div class="result-actions">
 <a class="btn x-btn" id="xShareFinalBtn" href="#" target="_blank" rel="noopener">Xで最終結果を共有する</a>
-<button class="btn" id="finalZukanBtn" type="button">カード図鑑で復習する</button>
+<button class="btn leaf" id="finalZukanBtn" type="button">カード図鑑で復習する</button>
 <button class="btn ghost" id="finalRetryBtn" type="button">もう一度受験する</button>
 </div>
 </div>
@@ -414,42 +472,42 @@ body.exam-mode .wrap{padding-top:12px}
 /* img: oriがアップロードする画像ファイル名。images/ を優先し、無ければ assets/ の仮画像、
    まだ無い間は絵文字プレースホルダーが表示される。 */
 var WORDS=[
-{id:"valley",name:"びわ湖バレイ",cat:"場所",glyph:"谷",emoji:"🚠",color:"#009fe3",img:"biwakovalley.png",pin:[24,58],
+{id:"valley",name:"びわ湖バレイ",cat:"場所",glyph:"谷",emoji:"🚠",color:"#009fe3",img:"biwakovalley.webp",pin:[24,58],
 q:"びわ湖バレイの山頂エリアへ行く乗り物は？",
 choices:["ロープウェイ","モノレール","観覧車","ケーブルカー"],answer:0,
 desc:"大津市の山岳リゾート。121人乗りのロープウェイで約5分、標高約1,100mの「びわ湖テラス」から琵琶湖を一望できます。冬はスキー場になります。",
 link:"https://www.biwako-valley.com/tips/biwako_terrace/",linkLabel:"びわ湖バレイ公式"},
-{id:"hikone",name:"彦根城",cat:"場所",glyph:"城",emoji:"🏯",color:"#e86a17",img:"hikonejo.png",pin:[86,47],
+{id:"hikone",name:"彦根城",cat:"場所",glyph:"城",emoji:"🏯",color:"#e86a17",img:"hikonejo.webp",pin:[86,47],
 q:"彦根城は天守が〇〇に指定されている、日本に5つしかない城の１つです。「〇〇」に入るのは？",
 choices:["世界遺産","国宝","重要伝統的建造物群","国定公園"],answer:1,
 desc:"江戸時代の姿を残す現存天守のひとつで、国宝に指定されています。赤い兜の猫キャラクター「ひこにゃん」でもおなじみです。",
 link:"https://rurubu.jp/andmore/article/18452",linkLabel:"彦根城ガイド"},
-{id:"ibuki",name:"伊吹山",cat:"場所",glyph:"山",emoji:"⛰️",color:"#5da244",img:"ibukiyama summer.png",pin:[93,26],
+{id:"ibuki",name:"伊吹山",cat:"場所",glyph:"山",emoji:"⛰️",color:"#5da244",img:"ibukiyama summer.webp",pin:[93,26],
 q:"伊吹山は滋賀県でいちばんどんな山？",
 choices:["北にある山","雪が降らない山","高い山","湖に近い山"],answer:2,
 desc:"滋賀県の最高峰で、日本百名山のひとつ。山頂付近は高山植物のお花畑として知られ、国の天然記念物にも指定されています。",
 link:"https://www.city.maibara.lg.jp/mtibuki/index.html",linkLabel:"伊吹山公式サイト（米原市）"},
-{id:"kurokabe",name:"黒壁",cat:"場所",glyph:"壁",emoji:"🫙",color:"#3a3a4a",img:"kurokabe.png",pin:[78,17],
+{id:"kurokabe",name:"黒壁",cat:"場所",glyph:"壁",emoji:"🫙",color:"#3a3a4a",img:"kurokabe.webp",pin:[78,17],
 q:"長浜の「黒壁スクエア」で有名な工芸は？",
 choices:["陶器","漆器","和紙","ガラス"],answer:3,
 desc:"黒漆喰の旧銀行「黒壁銀行」を改装した黒壁ガラス館を中心に、ガラスのショップや工房が集まる長浜の街並みです。制作体験もできます。",
 link:"https://www.kurokabe.co.jp/about_kurokabe/",linkLabel:"黒壁公式"},
-{id:"blume",name:"ブルーメの丘",cat:"場所",glyph:"花",emoji:"🌼",color:"#8fbf5a",img:"blemenooka.png",pin:[80,74],
-q:"「ブルーメ」はドイツ語で何という意味？",
-choices:["花","丘","羊","風"],answer:0,
+{id:"blume",name:"ブルーメの丘",cat:"場所",glyph:"花",emoji:"🌼",color:"#6aa84f",img:"blemenooka.webp",hideImg:true,pin:[80,74],
+q:"日野町にあるブルーメの丘は、どんな施設？",
+choices:["体験型農業公園","水族館","スキー場","温泉施設"],answer:0,
 desc:"日野町にある体験型農業公園。中世ドイツの農村をイメージした園内では、四季の花畑や動物とのふれあいが楽しめます。",
 link:"https://www.blumenooka.jp/information/",linkLabel:"ブルーメの丘公式"},
-{id:"metasequoia",name:"メタセコイア並木",cat:"場所",glyph:"木",emoji:"🌲",color:"#5b8c3e",img:"metasekoiyanamiki.png",pin:[18,20],
+{id:"metasequoia",name:"メタセコイア並木",cat:"場所",glyph:"木",emoji:"🌲",color:"#5b8c3e",img:"metasekoiyanamiki.webp",pin:[18,20],
 q:"高島市マキノのメタセコイア並木、約何本が並んでいる？",
 choices:["100本","300本","500本","700本"],answer:2,
 desc:"約2.4kmにわたって約500本が並ぶ並木道。新緑・深緑・紅葉・雪景色と、四季ごとに表情が変わります。",
 link:"https://www.city.takashima.lg.jp/soshiki/shokokankobu/kankoshinkoka/2/3/689.html",linkLabel:"高島市公式"},
-{id:"biwako",name:"琵琶湖",cat:"場所",glyph:"湖",emoji:"🌊",color:"#009fe3",img:"shigaken.png",pin:[50,34],
+{id:"biwako",name:"琵琶湖",cat:"場所",glyph:"湖",emoji:"🌊",color:"#009fe3",img:"shigaken.webp",pin:[50,34],
 q:"琵琶湖の面積は、滋賀県のおよそ何分の1？",
 choices:["2分の1","3分の1","6分の1","10分の1"],answer:2,
 desc:"日本最大の淡水湖で、面積は約670平方キロメートル。およそ400万年の歴史をもつ古代湖で、県の面積の約6分の1を占めます。",
 link:"https://www.pref.shiga.lg.jp/de51/2878.html",linkLabel:"滋賀県公式"},
-{id:"igos",name:"イーゴス",cat:"場所",glyph:"輪",emoji:"🎡",color:"#8e5bb5",img:"igosu.png",pin:[36,80],
+{id:"igos",name:"イーゴス",cat:"場所",glyph:"輪",emoji:"🎡",color:"#8e5bb5",img:"igosu.webp",pin:[36,80],
 q:"大津にあった大観覧車「イーゴス108」の名前の由来は？",
 choices:["滋賀の方言","地名の略","設計者の名前","「すごーい」の逆読み"],answer:3,
 desc:"びわ湖タワーにあった高さ108mの大観覧車で、完成当時は世界最大級でした。名前は「すごーい」を逆から読んだもの。今は解体され、ベトナムへ移設されています。",
@@ -464,42 +522,137 @@ q:"滋賀の方言「ちゅんちゅん」はどんな様子？",
 choices:["小鳥が鳴いている","お湯が沸騰している","雨が降っている","雪が積もっている"],answer:1,
 desc:"お湯が沸いた・熱い状態を表す近江弁。「お風呂ちゅんちゅんやで」と使います。スズメの鳴き声みたいな響きがかわいい方言です。",
 link:"https://www.chunichi.co.jp/article/184455",linkLabel:"中日新聞"},
-{id:"omigyu",name:"近江牛",cat:"たべもの",glyph:"牛",emoji:"🥩",color:"#b03a2e",img:"ohmigyu.png",
+{id:"omigyu",name:"近江牛",cat:"たべもの",glyph:"牛",emoji:"🥩",color:"#b03a2e",img:"ohmigyu.webp",
 q:"近江牛が「日本三大和牛」のひとつと称される理由に近いのは？",
 choices:["日本でいちばん新しい銘柄だから","海外で生まれた牛だから","約400年の歴史と肥育技術の高さ","飼育頭数がいちばん多いから"],answer:2,
 desc:"滋賀県内で育てられる黒毛和種の牛肉。約400年前から生産が続く古い銘柄牛で、脂の口溶けのよさが特徴です。",
 link:"https://www.maff.go.jp/j/shokusan/gi_act/register/0056/index.html",linkLabel:"農林水産省 GI登録"},
-{id:"champon",name:"近江ちゃんぽん",cat:"たべもの",glyph:"麺",emoji:"🍜",color:"#e08a00",img:"ohmichanpon.png",
+{id:"champon",name:"近江ちゃんぽん",cat:"たべもの",glyph:"麺",emoji:"🍜",color:"#e08a00",img:"ohmichanpon.webp",
 q:"近江ちゃんぽんのスープの特徴は？",
 choices:["白濁した豚骨スープ","真っ赤な辛口スープ","スープがない","澄んだ和風だし"],answer:3,
 desc:"彦根生まれのご当地麺。昆布と削り節の澄んだ黄金色のだしで、たっぷりの野菜と豚肉を煮込みます。途中でお酢を回しかける食べ方も定番です。",
 link:"http://ohmi-chanpon.com/about_champon",linkLabel:"近江ちゃんぽんについて"},
-{id:"saba",name:"鯖そうめん",cat:"たべもの",glyph:"鯖",emoji:"🐟",color:"#38b6e8",img:"sabasoumen.png",
+{id:"saba",name:"鯖そうめん",cat:"たべもの",glyph:"鯖",emoji:"🐟",color:"#2e9fd8",img:"sabasoumen.webp",hideImg:true,
 q:"鯖そうめんの作り方として正しいのは？",
 choices:["焼き鯖を甘辛く煮て、その煮汁でそうめんを煮る","そうめんを揚げて鯖にのせる","生の鯖をそうめんに混ぜる","鯖の缶詰をそうめんにのせるだけ"],answer:0,
 desc:"長浜周辺の湖北に伝わる郷土料理。焼き鯖を甘辛い出汁で煮込み、その煮汁でそうめんを煮て鯖をのせます。濃い味付けで、ご飯のおかずにもなります。",
 link:"https://www.nikkei.com/article/DGXKZO70526960R30C21A3KNTP00/",linkLabel:"日本経済新聞"},
-{id:"konnyaku",name:"赤こんにゃく",cat:"たべもの",glyph:"赤",emoji:"🍢",color:"#d7263d",img:"akakonnyaku.png",
+{id:"konnyaku",name:"赤こんにゃく",cat:"たべもの",glyph:"赤",emoji:"🍢",color:"#d7263d",img:"akakonnyaku.webp",
 q:"赤こんにゃくの赤い色は何で付けられている？",
 choices:["唐辛子","鉄分（三二酸化鉄）","トマト","紅しょうが"],answer:1,
 desc:"近江八幡の名物。鉄分で赤く染められていて、煮ても色が抜けません。独特のにおいが少なく、ぷりぷりした食感が特徴です。",
 link:"https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/aka_konnyaku_ni_shiga.html",linkLabel:"農林水産省 郷土料理"},
-{id:"funazushi",name:"鮒寿司",cat:"たべもの",glyph:"鮒",emoji:"🍣",color:"#5b8c3e",img:"hunazushi.png",
+{id:"funazushi",name:"鮒寿司",cat:"たべもの",glyph:"鮒",emoji:"🍣",color:"#5b8c3e",img:"hunazushi.webp",
 q:"鮒寿司はどんな食べ物？",
 choices:["鮒の握り寿司","鮒の天ぷら","塩漬けした鮒をご飯と漬けて発酵させたもの","鮒の蒲焼き"],answer:2,
 desc:"琵琶湖のニゴロブナを塩漬けし、ご飯と一緒に数か月漬け込んで乳酸発酵させる「なれずし」の代表格。寿司のルーツともいわれます。",
 link:"https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/funa_zushi_shiga.html",linkLabel:"農林水産省 郷土料理"},
-{id:"baum",name:"バウムクーヘン",cat:"たべもの",glyph:"輪",emoji:"🍰",color:"#c98a2d",img:"baumkuchen.png",
-q:"近江八幡の「ラ コリーナ」で焼きたてバウムクーヘンが名物のお店は？",
-choices:["黒壁ガラス館","びわ湖テラス","ブルーメの丘","クラブハリエ"],answer:3,
-desc:"和菓子のたねやと洋菓子のクラブハリエのフラッグシップ店「ラ コリーナ近江八幡」では、バウムクーヘンの製造工程を見学でき、焼きたてが味わえます。",
-link:"https://taneya.jp/la_collina/shopinfo/baumfactory/",linkLabel:"ラ コリーナ公式"}
+{id:"baum",name:"バウムクーヘン",cat:"たべもの",glyph:"輪",emoji:"🍰",color:"#c98a2d",img:"baumkuchen.webp",
+q:"バウムクーヘンの「バウム」はドイツ語で何の意味？",
+choices:["木","輪","甘い","焼く"],answer:0,
+desc:"「バウム（木）」＋「クーヘン（ケーキ）」で「木のケーキ」。回転する芯に生地を薄くかけては焼く、を何度も重ねるので、輪切りにすると木の年輪のような層が現れます。滋賀では近江八幡を中心に親しまれているお菓子です。",
+link:"https://www.weblio.jp/content/%E3%83%90%E3%82%AA%E3%83%A0%E3%82%AF%E3%83%BC%E3%83%92%E3%82%A7%E3%83%B3",linkLabel:"バウムクーヘンの解説"}
 ];
 var CATS=["場所","たべもの","ことば"];
 var BONUS=2417;
 var state={idx:0,answers:{},score:0,finished:false,extraBonus:0};
 var $=function(id){return document.getElementById(id)};
 function toast(msg){var t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2600)}
+/* 効果音: 外部ファイルを使わず Web Audio API で合成する。
+   AudioContext はユーザー操作（クリック）の中でだけ生成・再開するので自動再生はしない。 */
+var soundOn=true,audioCtx=null,masterGain=null;
+try{soundOn=localStorage.getItem("shigaKenteiSound")!=="off"}catch(e){}
+function applySoundToggle(){
+  var b=$("soundToggle");
+  b.setAttribute("aria-pressed",soundOn?"true":"false");
+  b.textContent=soundOn?"🔊 音 ON":"🔇 音 OFF";
+}
+function ensureAudio(){
+  if(!soundOn)return null;
+  if(!audioCtx){
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC)return null;
+    audioCtx=new AC();
+    masterGain=audioCtx.createGain();
+    masterGain.gain.value=0.55;
+    masterGain.connect(audioCtx.destination);
+  }
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  return audioCtx;
+}
+function tone(freq,delay,dur,type,vol,freqEnd){
+  var ctx=ensureAudio();if(!ctx)return;
+  var t=ctx.currentTime+delay;
+  var osc=ctx.createOscillator(),g=ctx.createGain();
+  osc.type=type;
+  osc.frequency.setValueAtTime(freq,t);
+  if(freqEnd)osc.frequency.exponentialRampToValueAtTime(freqEnd,t+dur);
+  g.gain.setValueAtTime(0.0001,t);
+  g.gain.linearRampToValueAtTime(vol,t+0.012);
+  g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+  osc.connect(g);g.connect(masterGain);
+  osc.start(t);osc.stop(t+dur+0.05);
+}
+function playSfx(name){
+  if(!soundOn)return;
+  switch(name){
+    case "pop": /* ボタンタップ: 軽いポップ音 */
+      tone(440,0,0.09,"triangle",0.14,780);break;
+    case "correct": /* 正解: 明るい2音 */
+      tone(784,0,0.16,"triangle",0.16);
+      tone(1175,0.12,0.26,"triangle",0.16);break;
+    case "wrong": /* 不正解: 柔らかい下降音（ブザーにしない） */
+      tone(440,0,0.2,"sine",0.12);
+      tone(349,0.16,0.3,"sine",0.11);break;
+    case "next": /* 次の問題へ: 上昇スイープ */
+      tone(520,0,0.18,"sine",0.1,880);break;
+    case "unlock": /* カード解放: 小さなキラキラ音 */
+      tone(1046,0,0.14,"sine",0.07);
+      tone(1318,0.07,0.14,"sine",0.07);
+      tone(1568,0.14,0.22,"sine",0.07);break;
+    case "fanfare": /* 結果画面: 短いファンファーレ風 */
+      tone(523,0,0.18,"triangle",0.15);
+      tone(659,0.11,0.18,"triangle",0.15);
+      tone(784,0.22,0.18,"triangle",0.15);
+      tone(1046,0.33,0.45,"triangle",0.16);break;
+    case "extra": /* エクストラ問題ボタン: きらめく上昇音 */
+      tone(784,0,0.14,"triangle",0.13);
+      tone(988,0.08,0.14,"triangle",0.13);
+      tone(1175,0.16,0.14,"triangle",0.13);
+      tone(1568,0.24,0.34,"triangle",0.14);break;
+    case "know": /* 知ってる！: ボーナスの明るいアルペジオ */
+      tone(659,0,0.16,"triangle",0.15);
+      tone(784,0.1,0.16,"triangle",0.15);
+      tone(1046,0.2,0.16,"triangle",0.15);
+      tone(1318,0.3,0.5,"triangle",0.16);break;
+    case "dunno": /* 知らない…: 下がってから少し持ち直す優しい音 */
+      tone(523,0,0.2,"sine",0.11);
+      tone(440,0.16,0.2,"sine",0.11);
+      tone(392,0.32,0.22,"sine",0.1);
+      tone(523,0.52,0.32,"sine",0.1);break;
+  }
+}
+/* 音のオン/オフ切り替え。オフの間は playSfx が一切鳴らさない。 */
+$("soundToggle").addEventListener("click",function(){
+  soundOn=!soundOn;
+  try{localStorage.setItem("shigaKenteiSound",soundOn?"on":"off")}catch(e){}
+  applySoundToggle();
+  if(soundOn)playSfx("pop");
+});
+applySoundToggle();
+/* 専用の効果音があるボタン（次へ・エクストラ・知ってる/知らない・音切り替え）と
+   選択肢（正誤音が鳴る）以外は、タップで軽いポップ音を鳴らす。 */
+var SFX_OWN={nextBtn:1,extraBtn:1,knowBtn:1,dunnoBtn:1,soundToggle:1};
+document.querySelectorAll("button").forEach(function(b){
+  if(SFX_OWN[b.id])return;
+  b.addEventListener("click",function(){playSfx("pop")});
+});
+document.querySelectorAll("a.btn,.song-btn,.induce a").forEach(function(a){
+  a.addEventListener("click",function(){playSfx("pop")});
+});
+document.addEventListener("click",function(e){
+  if(e.target.closest&&e.target.closest(".card .ref,.feedback a"))playSfx("pop");
+});
 function correctCount(){return WORDS.filter(function(w){return state.answers[w.id]===true}).length}
 function gradeOf(n){
   if(n>=16)return{grade:"1級",title:"滋賀マスター",
@@ -515,8 +668,14 @@ function gradeOf(n){
   return{grade:"5級",title:"滋賀はじめまして",
     text:"ここからが滋賀との出会いです。さらに滋賀をマスターするために、図鑑のカードをひとつずつ読んで、気になるワードを見つけてみて。図鑑を読んでからもう一度受験すると、きっと点数が伸びますよ。"};
 }
-function phHTML(w,showName){
-  var img=w.img?'<img data-img="'+w.img+'" alt="'+w.name+'の写真" loading="lazy" onload="imgLoaded(this)">':"";
+function floatQs(){return '<span class="float-q f1" aria-hidden="true">？</span><span class="float-q f2" aria-hidden="true">？</span><span class="float-q f3" aria-hidden="true">？</span><span class="float-q f4" aria-hidden="true">？</span>'}
+function quizVisualHTML(w){
+  if(w.hideImg)return floatQs()+'<div><div class="ph-mystery" aria-hidden="true">？</div><span class="ph-sub">イラストは答えたあとに公開</span></div>';
+  if(!w.img)return floatQs()+'<div><div class="ph-word">'+w.name+'</div><span class="ph-sub">'+w.cat+'のワード</span></div>';
+  return phHTML(w,false);
+}
+function phHTML(w,showName,loadImg){
+  var img=(w.img&&loadImg!==false)?'<img data-img="'+w.img+'" alt="'+w.name+'の写真" loading="lazy" decoding="async" onload="imgLoaded(this)">':"";
   return '<div><div class="ph-emoji" aria-hidden="true">'+w.emoji+'</div>'
     +(showName?'<div class="ph-name">'+w.name+'</div>':"")+'</div>'+img;
 }
@@ -536,7 +695,7 @@ function renderPins(){
     d.className="pin"+(a===true?" correct":a===false?" wrong":"");
     d.style.left=w.pin[0]+"%";d.style.top=w.pin[1]+"%";
     d.setAttribute("aria-hidden","true");
-    d.innerHTML='<span class="dot"><i>'+(a===true?"✓":w.glyph)+'</i></span><span class="pin-name">'+w.name+'</span>';
+    d.innerHTML='<span class="dot"><i>'+(a===true?"✓":a===false?w.glyph:"？")+'</i></span><span class="pin-name">'+(a!==undefined?w.name:"？？？")+'</span>';
     stage.appendChild(d);
   });
 }
@@ -549,8 +708,8 @@ function renderZukan(){
     card.className="card"+(unlocked?"":" locked");
     card.innerHTML='<span class="no">No.'+(i+1)+' / 16</span>'
       +(unlocked?'<span class="stamp '+(a?"ok":"ng")+'">'+(a?"正解":"不正解")+'</span>':"")
-      +'<div class="ph" style="--ph1:'+w.color+';--ph2:'+w.color+'cc">'+phHTML(w,unlocked)+'</div>'
-      +'<span class="cat">'+w.cat+'</span>'
+      +'<div class="ph" style="--ph1:'+w.color+';--ph2:'+w.color+'cc">'+phHTML(w,unlocked,unlocked)+'</div>'
+      +'<span class="cat'+(w.cat==="たべもの"?" food":w.cat==="ことば"?" word":"")+'">'+w.cat+'</span>'
       +'<h3>'+(unlocked?w.name:"？？？")+'</h3>'
       +'<p class="desc">'+(unlocked?w.desc:"検定でこの問題に答えると解放されます。")+'</p>'
       +(unlocked?'<a class="ref" href="'+w.link+'" target="_blank" rel="noopener">'+w.linkLabel+'を見る →</a>':"");
@@ -578,13 +737,19 @@ function renderQuestion(){
   var vis=$("qVisual");
   vis.style.setProperty("--ph1",w.color);
   vis.style.setProperty("--ph2",w.color+"cc");
-  vis.innerHTML=phHTML(w,false);
+  vis.classList.remove("has-img");
+  vis.innerHTML=quizVisualHTML(w);
+  vis.setAttribute("aria-label",w.hideImg?"答えが分かってしまうため、イラストは伏せられています":(!w.img?"ワード「"+w.name+"」":w.name+"のイラスト"));
   hydrateImgs(vis);
-  $("qCat").textContent=w.cat+"の問題";
+  var qc=$("qCat");
+  qc.textContent=w.cat+"の問題";
+  qc.className="q-cat"+(w.cat==="たべもの"?" food":w.cat==="ことば"?" word":"");
   $("quizQ").textContent=w.q;
   var fb=$("feedback");fb.className="feedback";fb.innerHTML="";
   $("nextBtn").hidden=true;
   var box=$("choices");box.innerHTML="";
+  var maxChoiceLen=Math.max.apply(null,w.choices.map(function(c){return c.length}));
+  box.classList.toggle("one-col",maxChoiceLen>=14);
   var marks=["ア","イ","ウ","エ"];
   w.choices.forEach(function(c,i){
     var b=document.createElement("button");
@@ -598,6 +763,8 @@ function renderQuestion(){
 function answer(w,i,btn){
   if(state.answers[w.id]!==undefined)return;
   var ok=(i===w.answer);
+  playSfx(ok?"correct":"wrong");
+  setTimeout(function(){playSfx("unlock")},450);
   state.answers[w.id]=ok;
   if(ok)state.score+=100;
   $("scoreNow").textContent=state.score;
@@ -609,6 +776,7 @@ function answer(w,i,btn){
     if(j===w.answer)b.classList.add("correct");
     else if(j===i)b.classList.add("wrong");
   });
+  if(w.hideImg){var vis=$("qVisual");vis.innerHTML=phHTML(w,false);vis.setAttribute("aria-label",w.name+"のイラスト");hydrateImgs(vis)}
   var fb=$("feedback");
   fb.className="feedback show "+(ok?"good":"bad");
   fb.innerHTML='<span class="verdict">'+(ok?"○ 正解！ +100点":"× 不正解… 正解は「"+w.choices[w.answer]+"」")+'</span>'
@@ -621,7 +789,7 @@ function answer(w,i,btn){
   renderAll();
 }
 $("nextBtn").addEventListener("click",function(){
-  if(state.idx<15){state.idx++;renderQuestion();window.scrollTo({top:0,behavior:"smooth"})}
+  if(state.idx<15){playSfx("next");state.idx++;renderQuestion();window.scrollTo({top:0,behavior:"instant"})}
   else showResult();
 });
 $("startBtn").addEventListener("click",startExam);
@@ -667,10 +835,11 @@ function showResult(){
   );
   renderAll();
   show("resultView");
+  playSfx("fanfare");
 }
-$("extraBtn").addEventListener("click",function(){show("extraView")});
-$("knowBtn").addEventListener("click",function(){showExtraResult(true)});
-$("dunnoBtn").addEventListener("click",function(){showExtraResult(false)});
+$("extraBtn").addEventListener("click",function(){playSfx("extra");show("extraView")});
+$("knowBtn").addEventListener("click",function(){playSfx("know");showExtraResult(true)});
+$("dunnoBtn").addEventListener("click",function(){playSfx("dunno");showExtraResult(false)});
 function showExtraResult(know){
   state.extraBonus=know?BONUS:0;
   var finalScore=state.score+state.extraBonus;
@@ -698,6 +867,44 @@ function showExtraResult(know){
   if(know)toast(perfect?"4017点！滋賀県の面積とぴったり同じ！":"+2417点の大逆転！");
 }
 renderAll();
+
+/* エクストラ問題演出 */
+(function(){
+  var card=document.querySelector(".extra-card");
+  var inner=document.createElement("div");inner.className="flip-inner";
+  var back=document.createElement("div");back.className="flip-back";
+  while(card.firstChild)back.appendChild(card.firstChild);
+  var front=document.createElement("div");front.className="flip-front";
+  front.innerHTML="★ エクストラ問題 ★<br><small style='font-size:.55em'>最後の1問</small>";
+  inner.appendChild(front);inner.appendChild(back);card.appendChild(inner);
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  $("extraBtn").addEventListener("click",function(){
+    var kb=$("knowBtn"),db=$("dunnoBtn");
+    kb.disabled=true;db.disabled=true;
+    inner.classList.remove("flipped");
+    requestAnimationFrame(function(){requestAnimationFrame(function(){inner.classList.add("flipped")})});
+    setTimeout(function(){kb.disabled=false;db.disabled=false},reduced?0:550);
+  });
+  var stamp=document.createElement("div");stamp.className="extra-stamp";stamp.hidden=true;
+  stamp.innerHTML="<span><small>エクストラ</small><br><span class='pts'>+2417点</span><br><small>認 定</small></span>";
+  document.querySelector(".final-card").appendChild(stamp);
+  $("knowBtn").addEventListener("click",function(){
+    var fc=document.querySelector(".final-card");
+    stamp.hidden=false;stamp.classList.remove("slam");fc.classList.remove("shake");
+    void stamp.offsetWidth;stamp.classList.add("slam");fc.classList.add("shake");
+    if(reduced)return;
+    var from=state.score,to=state.score+BONUS,el=$("finalScore"),t0=null;
+    el.textContent=from.toLocaleString("ja-JP");
+    setTimeout(function(){
+      function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/700);
+        el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-p,3))).toLocaleString("ja-JP");
+        if(p<1)requestAnimationFrame(step)}
+      requestAnimationFrame(step);
+    },200);
+  });
+  $("dunnoBtn").addEventListener("click",function(){stamp.hidden=true});
+})();
+
 </script>
 </body>
 </html>
